@@ -24,7 +24,6 @@
       <button class="count-btn" data-count="4">4 Pemain</button>
     </div>
     <div class="avatar-grid" id="avatarGrid"></div>
-    <p class="avatar-count-hint" id="avatarCountHint" aria-live="polite">Avatar dipilih: 0/2</p>
     <div class="name-grid" id="nameGrid"></div>
     <div class="setup-actions">
       <button class="action-btn" id="backHome">← Kembali</button>
@@ -74,7 +73,7 @@
 </section>
 
 <div class="art-overlay card-overlay" id="cardOverlay" role="dialog" aria-modal="true" aria-label="Kartu permainan">
-  <div class="art-frame"><img id="cardArt" src="" alt="Kartu tantangan"><div id="quizHits"></div><div class="card-answer hidden" id="cardAnswer"><input id="cardAnswerInput" type="text" maxlength="180" placeholder="Ketik jawaban kelompok di sini..." aria-label="Jawaban kelompok"><button id="cardAnswerSubmit" type="button">Kirim Jawaban</button></div><button class="art-hit art-back" id="cardBack" aria-label="Selesaikan jawaban sebelum kembali ke papan"></button><div class="art-feedback" id="cardFeedback" aria-live="polite"></div></div>
+  <div class="art-frame"><img id="cardArt" src="" alt="Kartu tantangan"><div id="quizHits"></div><button class="art-hit art-back" id="cardBack" aria-label="Kembali ke papan"></button><div class="art-feedback" id="cardFeedback"></div></div>
 </div>
 <div class="art-overlay guide-overlay" id="guideOverlay" role="dialog" aria-modal="true" aria-label="Petunjuk permainan">
   <div class="art-frame"><img src="assets/petunjuk_permainan.jpeg" alt="Petunjuk permainan"><button class="art-hit guide-continue" id="guideContinue" aria-label="Lanjut pilih avatar"></button><button class="guide-home" id="guideHome">← Halaman awal</button></div>
